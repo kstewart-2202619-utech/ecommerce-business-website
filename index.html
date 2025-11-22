@@ -1,0 +1,291 @@
+<!-- Name: Krystal Stewart
+ ID: 2202619
+IA # 2 -->
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EcoWear Co. & More - Sustainable fashion accessories made from eco-friendly materials">
+    <meta name="keywords" content="eco-friendly, sustainable, fashion, accessories, organic">
+    <title>EcoWear Co. & More</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+    <!-- Header Section -->
+
+    <section id="header">
+        <a href="#"><img src="Assets2/logo.png" class="logo" alt=""></a>
+        <div>
+           <ul id="navbar">
+               <li><a class="active" href="index.html">Home</a></li>
+               <li><a href="products.html">Products</a></li>
+               <li><a href="about.html">About Us</a></li>
+               <li><a href="login.html">Login</a></li>
+               <li><a href="register.html">Register</a></li>
+               <li id="lg-bag">
+               <a href="cart.html" class="cart-icon" aria-label="Shopping cart with 0 items">
+                   <i class="fa-solid fa-cart-shopping"></i>
+                   <span class="cart-count" id="cartCount">0</span>
+               </a>
+           </li> 
+           <a href="#" id="close" aria-label="Close menu"><i class="fas fa-times"></i></a>
+        </ul>
+    </div>
+    
+    <div id="mobile">
+        <a href="cart.html" class="cart-icon" aria-label="Shopping cart with 0 items">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count" id="cartCountMobile">0</span>
+        </a> 
+        <i id="bar" class="fas fa-outdent" aria-label="Open menu"></i>
+    </div>
+</section>
+
+    <!-- IA#2 Q3b - Main Content Area -->
+    <main id="main-content" class="main-content">
+
+    <!-- IA#2 Q1a - Hero Section -->
+
+    <section id="home" class="hero">
+        <div class="container">
+            <img src="Assets2/hero.png" alt="Sustainable fashion background" class="hero-bg-image">
+        <div class="hero-content">
+            <h1 id="hero-heading">Welcome to EcoWear Co. & More</h1>
+            <h2>"Sustainability You Can Trust"</h2>
+            <h4>Elevate your wardrobe with ethically sourced accessories crafted from renewable materials. </h4>
+            <h3>Fashion that feels good, looks great, and protects our planet.</h3>
+            <h3>SUPER VALUE DEALS🚨</h3>
+            <p>Save up to 50% on your first order❗❗❗</p>
+            <p>Shop our Collection now 🍂</p>
+            <a href="products.html" class="btn btn=light">Shop Now</a>
+        </div>
+    </section>
+
+
+     <!-- IA#2 Q1b - Featured Products Section (CSS Grid) -->
+        <section class="products-container" aria-labelledby="featured-products">
+            <h2 id="featured-products" class="section-title">Featured Products</h2>
+            
+            <div class="products-grid" id="featuredProducts">
+                <!-- IA#2 Q2a - Products will be dynamically loaded via JavaScript -->
+            </div>
+        </section>
+
+
+     <!-- IA#2 Q1c - Why Choose EcoWear Section -->
+        <section class="about-preview" aria-labelledby="why-choose">
+            <h4 id="why-choose" class="section-title">Why Choose EcoWear?</h4>
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fas fa-leaf" aria-hidden="true"></i>
+                    <h3>100% Sustainable</h3>
+                    <p>All our products are made from eco-friendly, renewable materials</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-hands-helping" aria-hidden="true"></i>
+                    <h3>Ethically Sourced</h3>
+                    <p>We partner with local artisans who practice fair trade</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-recycle" aria-hidden="true"></i>
+                    <h3>Zero Waste</h3>
+                    <p>Our packaging is 100% recyclable and biodegradable</p>
+                </div>
+            </div>
+        </section>
+
+            <!-- Sustainability Stats -->
+<section class="eco-stats">
+    <div class="eco-stat">
+        <i class="fas fa-globe-americas"></i>
+        <h3>12,500+</h3>
+        <p>Plastic bottles recycled into new products</p>
+    </div>
+
+    <div class="eco-stat">
+        <i class="fas fa-seedling"></i>
+        <h3>4,000+</h3>
+        <p>Trees planted through your purchases</p>
+    </div>
+
+    <div class="eco-stat">
+        <i class="fas fa-users"></i>
+        <h3>10,000+</h3>
+        <p>Happy eco-friendly customers</p>
+    </div>
+
+    <div class="eco-stat">
+        <i class="fas fa-recycle"></i>
+        <h3>98%</h3>
+        <p>Waste reduction in our production cycle</p>
+    </div>
+</section>
+
+<!-- How It's Made -->
+<section class="process-section">
+    <h2 class="section-title">How Our EcoWear Products Are Made</h2>
+
+    <div class="process-grid">
+        <div class="process-step">
+            <i class="fas fa-hand-holding-water"></i>
+            <h3>Step 1</h3>
+            <p>Materials collected from recycling centers.</p>
+        </div>
+
+        <div class="process-step">
+            <i class="fas fa-tools"></i>
+            <h3>Step 2</h3>
+            <p>Local artisans handcraft each item with care.</p>
+        </div>
+
+        <div class="process-step">
+            <i class="fas fa-box"></i>
+            <h3>Step 3</h3>
+            <p>Products packed in biodegradable packaging.</p>
+        </div>
+
+        <div class="process-step">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Step 4</h3>
+            <p>Shipped carbon-neutral directly to your home.</p>
+        </div>
+    </div>
+</section>
+    </main>
+
+
+        <!-- IA#2 Q1d - Promotional Banner and Newsletter Signup -->
+
+        <section id="banner" class="section-m1">
+            <h3>Repair Services </h4>
+            <h4>Extend the life of your EcoWear products with our repair services!</h2>
+            <h2>Up to <span>80% Off</span> - All Bags and Phone Cases</h2>
+            <a href="products.html">
+                <button class="normal">Learn More →</button>
+            </a>
+        </section>
+
+                <!-- Sliding Testimonial Carousel -->
+<section class="testimonial-carousel">
+    <h2 class="section-title">What Our Customers Say</h2>
+
+    <div class="carousel-container">
+
+        <div class="carousel-track">
+
+            <div class="carousel-item">
+    <div class="stars">
+        ★★★★★
+    </div>
+    <p class="review-text">
+        “EcoWear products are amazing! The quality is fantastic and I feel good shopping sustainably.”
+    </p>
+    <h4 class="review-author">— Alicia D.</h4>
+</div>
+
+<div class="carousel-item">
+    <div class="stars">
+        ★★★★☆
+    </div>
+    <p class="review-text">
+        “Fast shipping, great eco-friendly packaging, and top-notch customer service!”
+    </p>
+    <h4 class="review-author">— Marcus J.</h4>
+</div>
+
+<div class="carousel-item">
+    <div class="stars">
+        ★★★★★
+    </div>
+    <p class="review-text">
+        “I absolutely love the designs. Stylish, affordable, and good for the planet.”
+    </p>
+    <h4 class="review-author">— Shanice P.</h4>
+</div>
+
+<div class="carousel-item">
+    <div class="stars">
+        ★★★★☆
+    </div>
+    <p class="review-text">
+        “My go-to shop for eco accessories. Highly recommended!”
+    </p>
+    <h4 class="review-author">— Kyle R.</h4>
+</div>
+
+        </div>
+
+        <!-- Navigation Buttons -->
+        <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+</section>
+
+
+        <section id="newsletter">
+            <div class="newstext">
+                <h4>Join Our Eco-Friendly Movement</h4>
+                <p>Get E-mail updates about our latest shop and <span>special offers.</span></p>
+            </div>
+            <div class="form">
+                <input type="text" placeholder="Your email address">
+                <button class="normal">Sign Up</button>
+            </div>
+        </section>
+
+        
+ <!-- IA#2 Q3b - Footer (Semantic HTML) -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About EcoWear Co. & More</h4>
+                <p>Sustainable fashion accessories for the conscious consumer. Quality products that care for the planet.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                    <li><a href="returns.html">Returns</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#facebook" aria-label="Follow us on Facebook"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="#instagram" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="#twitter" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 EcoWear Co. & More All rights reserved. </p>
+        </div>
+    </footer>
+
+    <!-- IA#2 Q3a - External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

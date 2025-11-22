@@ -1,0 +1,376 @@
+<!-- Name: Krystal Stewart
+ ID: 2202619
+IA # 2 -->
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete your purchase">
+    <title>Checkout | EcoWear Co. & More</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+    <!-- Header Section -->
+
+    <section id="header">
+        <a href="#"><img src="Assets2/logo.png" class="logo" alt=""></a>
+        <div>
+           <ul id="navbar">
+               <li><a href="index.html">Home</a></li>
+               <li><a href="products.html">Products</a></li>
+               <li><a href="about.html">About Us</a></li>
+               <li><a href="login.html">Login</a></li>
+               <li><a href="register.html">Register</a></li>
+               <li id="lg-bag">
+               <a href="cart.html" class="cart-icon" aria-label="Shopping cart with 0 items">
+                   <i class="fa-solid fa-cart-shopping"></i>
+                   <span class="cart-count" id="cartCount">0</span>
+               </a>
+           </li> 
+           <a href="#" id="close" aria-label="Close menu"><i class="fas fa-times"></i></a>
+        </ul>
+    </div>
+    
+    <div id="mobile">
+        <a href="cart.html" class="cart-icon" aria-label="Shopping cart with 0 items">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count" id="cartCountMobile">0</span>
+        </a> 
+        <i id="bar" class="fas fa-outdent" aria-label="Open menu"></i>
+    </div>
+</section>
+
+    <!-- IA#2 Q3b - Main Content -->
+    <main id="main-content" class="main-content">
+        
+        <h1 class="section-title">Checkout</h1>
+
+        <!-- IA#2 Q1b - Checkout Layout (CSS Grid) -->
+        <div class="checkout-container">
+            
+            <!-- Checkout Form -->
+            <div class="checkout-form">
+                <form id="checkoutForm" novalidate>
+                    
+                    <!-- Personal Information Section -->
+                    <div class="checkout-section">
+                        <h3><i class="fas fa-user"></i> Personal Information</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name <span aria-label="required">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="firstName" 
+                                    name="firstName" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="firstNameError">
+                                <span class="error-message" id="firstNameError" role="alert"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName">Last Name <span aria-label="required">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="lastName" 
+                                    name="lastName" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="lastNameError">
+                                <span class="error-message" id="lastNameError" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="emailCheckout">Email Address <span aria-label="required">*</span></label>
+                                <input 
+                                    type="email" 
+                                    id="emailCheckout" 
+                                    name="emailCheckout" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="emailCheckoutError">
+                                <span class="error-message" id="emailCheckoutError" role="alert"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span aria-label="required">*</span></label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="phoneError">
+                                <span class="error-message" id="phoneError" role="alert"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Address Section -->
+                    <div class="checkout-section">
+                        <h3><i class="fas fa-shipping-fast"></i> Shipping Address</h3>
+                        
+                        <div class="form-group">
+                            <label for="address">Street Address <span aria-label="required">*</span></label>
+                            <input 
+                                type="text" 
+                                id="address" 
+                                name="address" 
+                                placeholder="123 Main Street"
+                                required
+                                aria-required="true"
+                                aria-describedby="addressError">
+                            <span class="error-message" id="addressError" role="alert"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City <span aria-label="required">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="city" 
+                                    name="city" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="cityError">
+                                <span class="error-message" id="cityError" role="alert"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="parish">Parish <span aria-label="required">*</span></label>
+                                <select 
+                                    id="parish" 
+                                    name="parish" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="parishError">
+                                    <option value="">Select Parish</option>
+                                    <option value="kingston">Kingston</option>
+                                    <option value="st-andrew">St. Andrew</option>
+                                    <option value="st-catherine">St. Catherine</option>
+                                    <option value="clarendon">Clarendon</option>
+                                    <option value="manchester">Manchester</option>
+                                    <option value="st-elizabeth">St. Elizabeth</option>
+                                    <option value="westmoreland">Westmoreland</option>
+                                    <option value="hanover">Hanover</option>
+                                    <option value="st-james">St. James</option>
+                                    <option value="trelawny">Trelawny</option>
+                                    <option value="st-ann">St. Ann</option>
+                                    <option value="st-mary">St. Mary</option>
+                                    <option value="portland">Portland</option>
+                                    <option value="st-thomas">St. Thomas</option>
+                                </select>
+                                <span class="error-message" id="parishError" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postalCode">Postal Code</label>
+                            <input 
+                                type="text" 
+                                id="postalCode" 
+                                name="postalCode">
+                        </div>
+                    </div>
+
+                    <!-- Billing Address Section -->
+                    <div class="checkout-section">
+                        <h3><i class="fas fa-shipping-fast"></i> Billing Address</h3>
+                        
+                        <div class="form-group">
+                            <label for="address">Street Address <span aria-label="required">*</span></label>
+                            <input 
+                                type="text" 
+                                id="address" 
+                                name="address" 
+                                placeholder="123 Main Street"
+                                required
+                                aria-required="true"
+                                aria-describedby="addressError">
+                            <span class="error-message" id="addressError" role="alert"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City <span aria-label="required">*</span></label>
+                                <input 
+                                    type="text" 
+                                    id="city" 
+                                    name="city" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="cityError">
+                                <span class="error-message" id="cityError" role="alert"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="parish">Parish <span aria-label="required">*</span></label>
+                                <select 
+                                    id="parish" 
+                                    name="parish" 
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="parishError">
+                                    <option value="">Select Parish</option>
+                                    <option value="kingston">Kingston</option>
+                                    <option value="st-andrew">St. Andrew</option>
+                                    <option value="st-catherine">St. Catherine</option>
+                                    <option value="clarendon">Clarendon</option>
+                                    <option value="manchester">Manchester</option>
+                                    <option value="st-elizabeth">St. Elizabeth</option>
+                                    <option value="westmoreland">Westmoreland</option>
+                                    <option value="hanover">Hanover</option>
+                                    <option value="st-james">St. James</option>
+                                    <option value="trelawny">Trelawny</option>
+                                    <option value="st-ann">St. Ann</option>
+                                    <option value="st-mary">St. Mary</option>
+                                    <option value="portland">Portland</option>
+                                    <option value="st-thomas">St. Thomas</option>
+                                </select>
+                                <span class="error-message" id="parishError" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postalCode">Postal Code</label>
+                            <input 
+                                type="text" 
+                                id="postalCode" 
+                                name="postalCode">
+                        </div>
+                    </div>
+
+                    <!-- Payment Information Section -->
+                    <div class="checkout-section">
+                        <h3><i class="fas fa-credit-card"></i> Payment Information</h3>
+                        
+                        <div class="form-group">
+                            <label for="paymentMethod">Payment Method <span aria-label="required">*</span></label>
+                            <select 
+                                id="paymentMethod" 
+                                name="paymentMethod" 
+                                required
+                                aria-required="true"
+                                aria-describedby="paymentMethodError">
+                                <option value="">Select Payment Method</option>
+                                <option value="credit-card">Credit Card</option>
+                                <option value="debit-card">Debit Card</option>
+                                <option value="cash">Cash on Delivery</option>
+                            </select>
+                            <span class="error-message" id="paymentMethodError" role="alert"></span>
+                        </div>
+
+                    </div>
+
+                    <!-- Success Message -->
+                    <div id="checkoutSuccess" class="success-message hidden" role="alert"></div>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-check"></i> Confirm Order
+                        </button>
+                        <button type="button" class="btn btn-outline" onclick="window.location.href='cart.html'">
+                            <i class="fas fa-times"></i> Cancel
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+                <h3 class="summary-title">Order Summary</h3>
+                
+                <div id="orderItems" style="margin-bottom: 1rem; max-height: 300px; overflow-y: auto;">
+                    <!-- Order items will be displayed here -->
+                </div>
+
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="checkoutSubtotal">$0.00</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Discount (10%):</span>
+                    <span id="checkoutDiscount">$0.00</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Tax (GCT 15%):</span>
+                    <span id="checkoutTax">$0.00</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Shipping Fee:</span>
+                    <span id="checkoutShipping">$5.00</span>
+                </div>
+                
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span id="checkoutTotal">$0.00</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- IA#2 Q3b - Footer (Semantic HTML) -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About EcoWear Co. & More</h4>
+                <p>Sustainable fashion accessories for the conscious consumer. Quality products that care for the planet.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                    <li><a href="returns.html">Returns</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#facebook" aria-label="Follow us on Facebook"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="#instagram" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="#twitter" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 EcoWear Co. & More All rights reserved. </p>
+        </div>
+    </footer>
+
+    <!-- IA#2 Q3a - External JavaScript -->
+    <script src="script.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", loadCart);
+</script>
+</body>
+</html>

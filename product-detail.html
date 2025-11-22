@@ -1,0 +1,305 @@
+<!-- Name: Krystal Stewart
+ ID: 2202619
+IA # 2 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product details">
+    <title>Product Details | EcoWear Co. & More</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    
+    <style>
+        /* Product Detail Page Styles */
+        .product-detail-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .product-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .product-detail-image {
+            width: 100%;
+            height: 500px;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #f0e6c0;
+            padding: 2rem;
+        }
+        
+        .product-detail-info h1 {
+            font-size: 2.5rem;
+            color: #5a3e2b;
+            margin-bottom: 1rem;
+        }
+        
+        .product-detail-price {
+            font-size: 2.5rem;
+            color: #a69a5b;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+        
+        .product-detail-rating {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .product-detail-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #666;
+            margin: 2rem 0;
+        }
+        
+        .product-detail-category {
+            display: inline-block;
+            background: #8fa89e;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .product-detail-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .quantity-selector label {
+            font-weight: 600;
+            color: #5a3e2b;
+        }
+        
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .quantity-controls button {
+            width: 40px;
+            height: 40px;
+            border: 2px solid #8fa89e;
+            background: white;
+            color: #8fa89e;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .quantity-controls button:hover {
+            background: #8fa89e;
+            color: white;
+        }
+        
+        .quantity-controls input {
+            width: 60px;
+            text-align: center;
+            font-size: 1.1rem;
+            border: 2px solid #d4d4d4;
+            border-radius: 8px;
+            padding: 0.5rem;
+        }
+        
+        .product-features {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-top: 3rem;
+        }
+        
+        .product-features h3 {
+            color: #5a3e2b;
+            margin-bottom: 1.5rem;
+        }
+        
+        .product-features ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .product-features li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #e0e0e0;
+            color: #666;
+        }
+        
+        .product-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .product-features li i {
+            color: #8fa89e;
+            margin-right: 0.75rem;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #8fa89e;
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .back-button:hover {
+            color: #5a3e2b;
+            transform: translateX(-5px);
+        }
+        
+        @media (max-width: 768px) {
+            .product-detail-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .product-detail-image {
+                height: 350px;
+            }
+            
+            .product-detail-info h1 {
+                font-size: 1.8rem;
+            }
+            
+            .product-detail-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <section id="header">
+        <a href="#"><img src="Assets2/logo.png" class="logo" alt=""></a>
+        <div>
+           <ul id="navbar">
+               <li><a href="index.html">Home</a></li>
+               <li><a href="products.html" class="active">Products</a></li>
+               <li><a href="about.html">About Us</a></li>
+               <li><a href="login.html">Login</a></li>
+               <li><a href="register.html">Register</a></li>
+               <li id="lg-bag">
+               <a href="cart.html" class="cart-icon" aria-label="Shopping cart">
+                   <i class="fa-solid fa-cart-shopping"></i>
+                   <span class="cart-count" id="cartCount">0</span>
+               </a>
+           </li> 
+           <a href="#" id="close" aria-label="Close menu"><i class="fas fa-times"></i></a>
+        </ul>
+    </div>
+    
+    <div id="mobile">
+        <a href="cart.html" class="cart-icon" aria-label="Shopping cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count" id="cartCountMobile">0</span>
+        </a> 
+        <i id="bar" class="fas fa-outdent" aria-label="Open menu"></i>
+    </div>
+</section>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+        <div class="product-detail-container">
+            <a href="products.html" class="back-button">
+                <i class="fas fa-arrow-left"></i> Back to Products
+            </a>
+            
+            <div class="product-detail-grid" id="productDetailGrid">
+                <!-- Product details will be loaded here by JavaScript -->
+                <div style="text-align: center; padding: 3rem;">
+                    <p>Loading product details...</p>
+                </div>
+            </div>
+            
+            <div class="product-features">
+                <h3><i class="fas fa-leaf"></i> Why Choose This Product?</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Made from 100% sustainable materials</li>
+                    <li><i class="fas fa-check-circle"></i> Ethically sourced and fair trade certified</li>
+                    <li><i class="fas fa-check-circle"></i> Biodegradable and eco-friendly packaging</li>
+                    <li><i class="fas fa-check-circle"></i> Handcrafted by local artisans</li>
+                    <li><i class="fas fa-check-circle"></i> 30-day money-back guarantee</li>
+                    <li><i class="fas fa-check-circle"></i> Free shipping on orders over $50</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About EcoWear Co. & More</h4>
+                <p>Sustainable fashion accessories for the conscious consumer.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                    <li><a href="returns.html">Returns</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#facebook"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="#instagram"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="#twitter"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 EcoWear Co. & More All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

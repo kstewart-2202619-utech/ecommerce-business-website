@@ -1,0 +1,190 @@
+<!-- Name: Krystal Stewart
+ ID: 2202619
+IA # 2 -->
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our collection of sustainable fashion accessories">
+    <title>Products | EcoWear Co. & More</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+    <!-- Header Section -->
+
+    <section id="header">
+        <a href="#"><img src="Assets2/logo.png" class="logo" alt=""></a>
+        <div>
+           <ul id="navbar">
+               <li><a href="index.html">Home</a></li>
+               <li><a class="active" href="products.html">Products</a></li>
+               <li><a href="about.html">About Us</a></li>
+               <li><a href="login.html">Login</a></li>
+               <li><a href="register.html">Register</a></li>
+               <li id="lg-bag">
+               <a href="cart.html" class="cart-icon" aria-label="Shopping cart with 0 items">
+                   <i class="fa-solid fa-cart-shopping"></i>
+                   <span class="cart-count" id="cartCount">0</span>
+               </a>
+           </li> 
+           <a href="#" id="close" aria-label="Close menu"><i class="fas fa-times"></i></a>
+        </ul>
+    </div>
+    
+    <div id="mobile">
+        <a href="cart.html" class="cart-icon" aria-label="Shopping cart with 0 items">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count" id="cartCountMobile">0</span>
+        </a> 
+        <i id="bar" class="fas fa-outdent" aria-label="Open menu"></i>
+    </div>
+</section>
+
+    <!-- IA#2 Q1a - Hero Section -->
+
+    <section id="page-header" class="fade-in">
+            <h2>Sustainable Style: Eco-Friendly Fashion Accessories for Every Look</h2>
+            <h3>Fashion that feels good, looks great, and protects our planet.</h3>
+            <h3>SUPER VALUE DEALS🚨</h3>
+            <p>Save up to 50% on your first order❗❗❗</p>
+    </section>
+
+    <!-- IA#2 Q3b - Main Content -->
+    <main id="main-content" class="main-content">
+        
+        <h1 class="section-title">Our Products</h1>
+
+        <!-- IA#2 Q2b - Search Section with Event Handlers -->
+        <section class="search-section" aria-label="Product search">
+            <div class="search-container">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Search for products..." 
+                        aria-label="Search products"
+                        class="search-input">
+                    <button id="searchBtn" class="btn btn-primary" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- IA#2 Q2b - Filter Section with Event Handlers -->
+        <section class="filter-section" aria-label="Product filters">
+            <div class="filter-container">
+                <label for="categoryFilter">Filter by Category:</label>
+                <select id="categoryFilter" class="filter-select" aria-label="Filter products by category">
+                    <option value="all">All Products</option>
+                    <option value="bags">Bags</option>
+                    <option value="accessories">Accessories</option>
+                    <option value="bottles">Bottles</option>
+                    <option value="home">Home</option>
+                </select>
+
+                <label for="sortFilter">Sort by:</label>
+                <select id="sortFilter" class="filter-select" aria-label="Sort products">
+                    <option value="default">Default</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- IA#2 Q1b - Products Grid (CSS Grid) -->    
+        <!-- IA#2 Q2a - Products loaded dynamically via JavaScript -->
+        <section class="products-container">
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </section>
+    </main>
+
+        <!-- IA#2 Q2b - Pagination Controls -->
+        <section class="pagination-section" aria-label="Product pagination">
+            <div class="pagination-container">
+                <button id="prevBtn" class="btn btn-outline" aria-label="Previous page">
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <span id="pageInfo" class="page-info">Page 1 of 1</span>
+                <button id="nextBtn" class="btn btn-outline" aria-label="Next page">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+
+     <!-- IA#2 Q1d - Promotional Banner and Newsletter Signup -->
+
+        <section id="newsletter">
+            <div class="newstext">
+                <h4>Join Our Eco-Friendly Movement</h4>
+                <p>Get E-mail updates about our latest shop and <span>special offers.</span></p>
+            </div>
+            <div class="form">
+                <input type="text" placeholder="Your email address">
+                <button class="normal">Sign Up</button>
+            </div>
+        </section>
+
+
+ <!-- IA#2 Q3b - Footer (Semantic HTML) -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About EcoWear Co. & More</h4>
+                <p>Sustainable fashion accessories for the conscious consumer. Quality products that care for the planet.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                    <li><a href="returns.html">Returns</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#facebook" aria-label="Follow us on Facebook"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="#instagram" aria-label="Follow us on Instagram"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="#twitter" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 EcoWear Co. & More All rights reserved. </p>
+        </div>
+    </footer>
+
+    <!-- IA#2 Q3a - External JavaScript -->
+    <script src="script.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", loadCart);
+</script>
+</body>
+</html>
