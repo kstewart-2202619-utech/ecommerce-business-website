@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation | EcoWear Co. & More</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body {
+            background: #f7f7f7;
+            font-family: 'Poppins', sans-serif;
+        }
+        .confirmation-container {
+            max-width: 600px;
+            margin: 4rem auto;
+            background: #fff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            animation: fadeIn 0.8s ease;
+        }
+        .confirmation-container i {
+            font-size: 5rem;
+            color: #2f855a;
+            margin-bottom: 1rem;
+        }
+        .confirmation-container h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        .confirmation-container p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+        .order-details {
+            background: #f2f2f2;
+            padding: 1rem;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+        .btn-home {
+            display: inline-block;
+            background: #2f855a;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        .btn-home:hover {
+            background: #276749;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="confirmation-container">
+        <i class="fas fa-check-circle"></i>
+
+        <h1>Order Confirmed!</h1>
+        <p>Thank you for shopping with <strong>EcoWear Co. & More</strong>.</p>
+        <p>Your order has been successfully placed.</p>
+
+        <div class="order-details">
+            <h3>Order Summary</h3>
+            <p><strong>Order Number:</strong> <span id="orderNumber"></span></p>
+            <p><strong>Estimated Delivery:</strong> 3–5 Business Days</p>
+        </div>
+
+        <a href="products.html" class="btn-home">Continue Shopping</a>
+    </div>
+
+    <script>
+        // Generate order number
+        const orderNum = Math.floor(Math.random() * 900000) + 100000;
+        document.getElementById("orderNumber").textContent = orderNum;
+
+        // Clear cart after confirmation
+        localStorage.removeItem("cartItems");
+    </script>
+
+    <!-- FontAwesome -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</body>
+</html>
